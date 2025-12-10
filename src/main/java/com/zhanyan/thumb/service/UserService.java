@@ -1,0 +1,15 @@
+package com.zhanyan.thumb.service;
+
+import com.zhanyan.thumb.model.entity.User;
+import com.baomidou.mybatisplus.extension.service.IService;
+import jakarta.servlet.http.HttpServletRequest;
+
+/**
+* @author xiaoh
+* @description 针对表【user】的数据库操作Service
+* @createDate 2025-12-08 14:47:08
+*/
+public interface UserService extends IService<User> {
+
+    User getLoginUser(HttpServletRequest request);
+}
